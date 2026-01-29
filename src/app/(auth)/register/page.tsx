@@ -57,7 +57,6 @@ export default function RegisterPage() {
     try {
       await axios.post('/api/auth/register', data);
       toast.success('Account created successfully');
-     await checkAuth();
       router.push('/dashboard');
       router.refresh();
     } catch (error: any) {

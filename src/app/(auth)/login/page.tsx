@@ -47,7 +47,6 @@ export default function LoginPage() {
     try {
       await axios.post('/api/auth/login', data);
       toast.success('Logged in successfully');
-      await checkAuth()
       router.push('/dashboard');
       router.refresh();
     } catch (error: any) {

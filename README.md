@@ -1,36 +1,168 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 📚 EduTask AI – Task Manager with AI Feedback
 
-## Getting Started
+EduTask AI is a full-stack task management platform built for **Students and Instructors**, featuring **AI-powered instant feedback**, role-based dashboards, and secure authentication.
 
-First, run the development server:
+🔗 **Live Application**: [https://task-manager-assignment-five.vercel.app/](https://task-manager-assignment-five.vercel.app/)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+🔗 **GitHub Repository**: [https://github.com/samaydhawale000/task-manager-assignment](https://github.com/samaydhawale000/task-manager-assignment)
+
+---
+
+## 🚀 Features
+
+### 🔐 Authentication
+
+* Login & Register pages
+* Secure authentication using JWT
+* Role-based access control (Student / Instructor)
+
+---
+
+### 👨‍🏫 Instructor Portal
+
+* Create tasks
+* Update tasks
+* Delete tasks
+* View student submissions
+* Automatic AI evaluation of submissions
+* Instructor dashboard with insights
+
+---
+
+### 👨‍🎓 Student Portal
+
+* View assigned tasks
+* Submit answers
+* Receive **instant AI feedback**
+* Automatic scoring system
+* Student dashboard to track performance
+
+---
+
+### 🤖 AI Integration
+
+* Integrated with OpenAI / Gemini AI
+* Evaluates student answers automatically
+* Returns structured feedback, score, and suggestions
+
+---
+
+### 📊 Dashboards
+
+* Separate dashboards for Students and Instructors
+* Task overview
+* Submission status
+* Performance insights
+
+---
+
+## 🧪 Demo Credentials
+
+### 👨‍🏫 Instructor Login
+
+```
+Email: samaydhawale1@gmail.com
+Password: Samay@123
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 👨‍🎓 Student Login
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+* Register a new student account
+* Login using registered credentials
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 🛠 Tech Stack
 
-To learn more about Next.js, take a look at the following resources:
+### Frontend
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+* Next.js (App Router)
+* React
+* TypeScript
+* Tailwind CSS
+* shadcn/ui
+* React Hook Form + Zod
+* Axios
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Backend
 
-## Deploy on Vercel
+* Next.js API Routes
+* Node.js
+* MongoDB with Mongoose
+* JWT Authentication
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### AI
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+* OpenAI / Google Gemini AI
+* Automated feedback & scoring
+
+### Deployment
+
+* Vercel
+* MongoDB Atlas
+
+---
+
+## 📂 Project Structure
+
+```
+src/
+├── app/
+│   ├── api/
+│   ├── auth/
+│   ├── dashboard/
+│   ├── tasks/
+│   └── submissions/
+├── components/
+├── hooks/
+├── lib/
+├── models/
+└── validators/
+```
+
+---
+
+## ⚙️ Environment Variables
+
+Create a `.env.local` file in the root directory:
+
+```env
+MONGODB_URI=your_mongodb_uri
+JWT_SECRET=your_jwt_secret
+GOOGLE_GENERATIVE_AI_API_KEY=your_ai_key
+```
+
+---
+
+## 🧑‍💻 Run Project Locally
+
+```bash
+git clone https://github.com/samaydhawale000/task-manager-assignment.git
+cd task-manager-assignment
+npm install
+npm run dev
+```
+
+Open in browser:
+👉 [http://localhost:3000](http://localhost:3000)
+
+---
+
+## 📌 Future Enhancements
+
+* File upload submissions
+* Task deadlines & reminders
+* Admin analytics dashboard
+* Pagination & advanced filters
+* AI feedback optimization
+
+---
+
+## 👤 Author
+
+**Samay Dhawale**
+Full-Stack Developer
+GitHub: [https://github.com/samaydhawale000](https://github.com/samaydhawale000)
+
+---
+

@@ -95,7 +95,7 @@ export default async function DashboardPage() {
         </div>
         {user.role === 'instructor' ? (
           <Button asChild>
-            <Link href="/tasks/create">
+            <Link href="/tasks/create" className="flex w-full items-center justify-start">
               <PlusCircle className="mr-2 h-4 w-4" />
               Create Task
             </Link>

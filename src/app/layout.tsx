@@ -4,6 +4,7 @@ import './globals.css';
 import { Toaster } from 'react-hot-toast';
 import { Header } from '../components/layout/Header';
 import { Footer } from '../components/layout/Footer';
+import AuthGuard from '../components/auth/AuthGuard';
 
 const inter = Inter({ subsets: ['latin'] });
 
@@ -20,6 +21,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={inter.className}>
+        <AuthGuard>
         <div className="min-h-screen flex flex-col bg-gray-50">
           <Header />
           <main className="flex-1 container mx-auto px-4 py-8">
@@ -28,6 +30,7 @@ export default function RootLayout({
           <Footer />
           <Toaster position="top-right" />
         </div>
+        </AuthGuard>
       </body>
     </html>
   );
